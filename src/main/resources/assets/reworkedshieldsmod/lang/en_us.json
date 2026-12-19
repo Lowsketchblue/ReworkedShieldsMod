@@ -1,6 +1,4 @@
 {
-  "item.reworkedshieldsmod.ruby": "Ruby :0",
-
   "item.reworkedshieldsmod.wooden_shield": "Wooden Shield",
   "item.reworkedshieldsmod.gold_shield": "Gold Shield",
   "item.reworkedshieldsmod.diamond_shield": "Diamond Shield",
@@ -12,5 +10,5 @@
   "enchantment.reworkedshieldsmod.bulwark": "Bulwark",
   "enchantment.reworkedshieldsmod.retribution": "Retribution",
 
-  "itemgroup.ruby": "Reworked Shields"
+  "itemgroup.reworkedshieldsmod.shields": "Reworked Shields"
 }

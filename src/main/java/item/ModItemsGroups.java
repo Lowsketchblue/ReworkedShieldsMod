@@ -13,9 +13,11 @@ import net.minecraft.util.Identifier;
 
 
 public class ModItemsGroups {
-    public static final ItemGroup RUBY_GROUP = Registry.register(Registries.ITEM_GROUP,
-            new Identifier(ReworkedShieldsMod.MOD_ID, "ruby"),
-            FabricItemGroup.builder().displayName(Text.translatable("itemgroup.ruby"))
+    public static final ItemGroup SHIELDS_GROUP = Registry.register(
+            Registries.ITEM_GROUP,
+            new Identifier(ReworkedShieldsMod.MOD_ID, "shields"),
+            FabricItemGroup.builder()
+                    .displayName(Text.translatable("itemgroup.reworkedshieldsmod.shields"))
                     .icon(() -> new ItemStack(Items.SHIELD)).entries((displayContext, entries) -> {
 
                         entries.add(ModItems.WOODEN_SHIELD);

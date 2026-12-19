@@ -11,8 +11,6 @@ import net.minecraft.registry.Registry;
 import net.minecraft.util.Identifier;
 
 public class ModItems {
-    //This creates the items using the function what we created called registerItem
-    public static final Item RUBY = registerItem("ruby", new Item(new FabricItemSettings()));
 
     //332
     public static final Item NETHERITE_SHIELD = registerItem("netherite_shield",
@@ -32,7 +30,7 @@ public class ModItems {
 
     //This two functions are used to add the created items to a Group Entrie
     private static void addItemsToIngredientItemGroup(FabricItemGroupEntries entries){
-        entries.add(RUBY);
+
     }
     public static void registerModItems(){ //Called on initial events (TutorialMod.onInitialize)
         ReworkedShieldsMod.LOGGER.info("Registering Mod Items for " + ReworkedShieldsMod.MOD_ID);
