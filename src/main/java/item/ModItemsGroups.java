@@ -16,15 +16,15 @@ public class ModItemsGroups {
     public static final ItemGroup RUBY_GROUP = Registry.register(Registries.ITEM_GROUP,
             new Identifier(ReworkedShieldsMod.MOD_ID, "ruby"),
             FabricItemGroup.builder().displayName(Text.translatable("itemgroup.ruby"))
-                .icon(() -> new ItemStack(Items.SHIELD)).entries((displayContext, entries) -> {
+                    .icon(() -> new ItemStack(Items.SHIELD)).entries((displayContext, entries) -> {
 
-                    entries.add(ModItems.WOODEN_SHIELD);
-                    entries.add(Items.SHIELD);
-                    entries.add(ModItems.GOLD_SHIELD);
-                    entries.add(ModItems.DIAMOND_SHIELD);
-                    entries.add(ModItems.NETHERITE_SHIELD);
+                        entries.add(ModItems.WOODEN_SHIELD);
+                        entries.add(Items.SHIELD);
+                        entries.add(ModItems.GOLD_SHIELD);
+                        entries.add(ModItems.DIAMOND_SHIELD);
+                        entries.add(ModItems.NETHERITE_SHIELD);
 
-            }).build());
+                    }).build());
     public static void registerItemGroups(){
         ReworkedShieldsMod.LOGGER.info("Registering item groups for "+ ReworkedShieldsMod.MOD_ID);
     }
